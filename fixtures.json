@@ -1,5 +1,5 @@
 {
- "updated": "28/11/2026 14:46",
+ "updated": "28/11/2026 21:38",
  "items": [
   {
    "d": "2026-11-20",
@@ -400,11 +400,11 @@
   {
    "d": "2026-11-22",
    "t": "15:00",
-   "L": "Ligue 1",
-   "h": "Paris FC",
-   "a": "Angers SCO",
+   "L": "Premier League",
+   "h": "Hull",
+   "a": "Brighton",
    "s": [
-    4,
+    2,
     0
    ],
    "f": 1
@@ -412,11 +412,11 @@
   {
    "d": "2026-11-22",
    "t": "15:00",
-   "L": "Premier League",
-   "h": "Hull",
-   "a": "Brighton",
+   "L": "Ligue 1",
+   "h": "Paris FC",
+   "a": "Angers SCO",
    "s": [
-    2,
+    4,
     0
    ],
    "f": 1
@@ -460,9 +460,9 @@
   {
    "d": "2026-11-22",
    "t": "17:30",
-   "L": "Premier League",
-   "h": "Liverpool",
-   "a": "Man United",
+   "L": "Bundesliga",
+   "h": "Werder Bremen",
+   "a": "Hamburg",
    "s": [
     4,
     0
@@ -472,9 +472,9 @@
   {
    "d": "2026-11-22",
    "t": "17:30",
-   "L": "Bundesliga",
-   "h": "Werder Bremen",
-   "a": "Hamburg",
+   "L": "Premier League",
+   "h": "Liverpool",
+   "a": "Man United",
    "s": [
     4,
     0
@@ -662,19 +662,6 @@
    "d": "2026-11-25",
    "t": "21:00",
    "L": "Premier League",
-   "h": "Club Brugge",
-   "a": "Liverpool",
-   "C": "Ligue des champions",
-   "s": [
-    0,
-    3
-   ],
-   "f": 1
-  },
-  {
-   "d": "2026-11-25",
-   "t": "21:00",
-   "L": "Premier League",
    "h": "Sporting CP",
    "a": "Man United",
    "C": "Ligue des champions",
@@ -700,13 +687,13 @@
   {
    "d": "2026-11-25",
    "t": "21:00",
-   "L": "Ligue 1",
-   "h": "Lille",
-   "a": "Bayern Munich",
+   "L": "Premier League",
+   "h": "Club Brugge",
+   "a": "Liverpool",
    "C": "Ligue des champions",
    "s": [
-    2,
-    1
+    0,
+    3
    ],
    "f": 1
   },
@@ -733,6 +720,19 @@
    "s": [
     2,
     2
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-25",
+   "t": "21:00",
+   "L": "Ligue 1",
+   "h": "Lille",
+   "a": "Bayern Munich",
+   "C": "Ligue des champions",
+   "s": [
+    2,
+    1
    ],
    "f": 1
   },
@@ -775,18 +775,6 @@
   {
    "d": "2026-11-27",
    "t": "21:00",
-   "L": "Premier League",
-   "h": "Nott'm Forest",
-   "a": "Chelsea",
-   "s": [
-    3,
-    2
-   ],
-   "f": 1
-  },
-  {
-   "d": "2026-11-27",
-   "t": "21:00",
    "L": "La Liga",
    "h": "Levante",
    "a": "Santander",
@@ -797,149 +785,256 @@
    "f": 1
   },
   {
+   "d": "2026-11-27",
+   "t": "21:00",
+   "L": "Premier League",
+   "h": "Nott'm Forest",
+   "a": "Chelsea",
+   "s": [
+    3,
+    2
+   ],
+   "f": 1
+  },
+  {
    "d": "2026-11-28",
    "t": "14:00",
    "L": "La Liga",
    "h": "Betis",
    "a": "Vallecano",
-   "live": true,
    "s": [
     0,
-    0
-   ]
+    1
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "15:00",
    "L": "Serie A",
    "h": "Frosinone",
-   "a": "Parma"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "15:30",
-   "L": "Bundesliga",
-   "h": "Paderborn",
-   "a": "Schalke 04"
+   "a": "Parma",
+   "s": [
+    3,
+    0
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "15:30",
    "L": "Bundesliga",
    "h": "Hamburg",
-   "a": "Bayern Munich"
+   "a": "Bayern Munich",
+   "s": [
+    0,
+    0
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "15:30",
    "L": "Bundesliga",
    "h": "FC Koln",
-   "a": "Elversberg"
+   "a": "Elversberg",
+   "s": [
+    5,
+    0
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-28",
+   "t": "15:30",
+   "L": "Bundesliga",
+   "h": "Paderborn",
+   "a": "Schalke 04",
+   "s": [
+    8,
+    1
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "15:30",
    "L": "Bundesliga",
    "h": "Mainz",
-   "a": "Union Berlin"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "16:00",
-   "L": "Premier League",
-   "h": "Leeds",
-   "a": "Coventry"
+   "a": "Union Berlin",
+   "s": [
+    2,
+    1
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "16:00",
    "L": "Premier League",
    "h": "Man United",
-   "a": "Brentford"
+   "a": "Brentford",
+   "s": [
+    0,
+    4
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-28",
+   "t": "16:00",
+   "L": "Premier League",
+   "h": "Leeds",
+   "a": "Coventry",
+   "s": [
+    3,
+    0
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "16:15",
    "L": "La Liga",
    "h": "Malaga",
-   "a": "Ath Bilbao"
+   "a": "Ath Bilbao",
+   "s": [
+    3,
+    4
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "17:15",
    "L": "Ligue 1",
    "h": "Angers SCO",
-   "a": "Lens"
+   "a": "Lens",
+   "s": [
+    2,
+    5
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "18:00",
    "L": "Serie A",
    "h": "Torino",
-   "a": "Lazio"
+   "a": "Lazio",
+   "s": [
+    1,
+    2
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "18:30",
    "L": "Bundesliga",
    "h": "Stuttgart",
-   "a": "Ein Frankfurt"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "18:30",
-   "L": "La Liga",
-   "h": "Elche",
-   "a": "Ath Madrid"
+   "a": "Ein Frankfurt",
+   "s": [
+    2,
+    2
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "18:30",
    "L": "Premier League",
    "h": "Ipswich",
-   "a": "Aston Villa"
+   "a": "Aston Villa",
+   "s": [
+    2,
+    2
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
-   "t": "20:45",
-   "L": "Ligue 1",
-   "h": "Nice",
-   "a": "Troyes"
+   "t": "18:30",
+   "L": "La Liga",
+   "h": "Elche",
+   "a": "Ath Madrid",
+   "s": [
+    2,
+    3
+   ],
+   "f": 1
   },
   {
    "d": "2026-11-28",
    "t": "20:45",
    "L": "Ligue 1",
    "h": "Paris SG",
-   "a": "Lorient"
+   "a": "Lorient",
+   "live": true,
+   "s": [
+    1,
+    0
+   ]
   },
   {
    "d": "2026-11-28",
    "t": "20:45",
    "L": "Ligue 1",
-   "h": "Le Mans",
-   "a": "Lille"
-  },
-  {
-   "d": "2026-11-28",
-   "t": "20:45",
-   "L": "Ligue 1",
-   "h": "Le Havre",
-   "a": "Strasbourg"
+   "h": "Nice",
+   "a": "Troyes",
+   "live": true,
+   "s": [
+    2,
+    1
+   ]
   },
   {
    "d": "2026-11-28",
    "t": "20:45",
    "L": "Serie A",
    "h": "Inter",
-   "a": "Genoa"
+   "a": "Genoa",
+   "live": true,
+   "s": [
+    3,
+    0
+   ]
+  },
+  {
+   "d": "2026-11-28",
+   "t": "20:45",
+   "L": "Ligue 1",
+   "h": "Le Mans",
+   "a": "Lille",
+   "live": true,
+   "s": [
+    1,
+    0
+   ]
+  },
+  {
+   "d": "2026-11-28",
+   "t": "20:45",
+   "L": "Ligue 1",
+   "h": "Le Havre",
+   "a": "Strasbourg",
+   "live": true,
+   "s": [
+    0,
+    1
+   ]
   },
   {
    "d": "2026-11-28",
    "t": "21:00",
    "L": "La Liga",
    "h": "Real Madrid",
-   "a": "Alaves"
+   "a": "Alaves",
+   "live": true,
+   "s": [
+    0,
+    1
+   ]
   },
   {
    "d": "2026-11-29",
@@ -980,8 +1075,15 @@
    "d": "2026-11-29",
    "t": "15:05",
    "L": "Premier League",
-   "h": "Sunderland",
-   "a": "Tottenham"
+   "h": "Brighton",
+   "a": "Newcastle"
+  },
+  {
+   "d": "2026-11-29",
+   "t": "15:05",
+   "L": "Premier League",
+   "h": "Crystal Palace",
+   "a": "Hull"
   },
   {
    "d": "2026-11-29",
@@ -994,15 +1096,8 @@
    "d": "2026-11-29",
    "t": "15:05",
    "L": "Premier League",
-   "h": "Brighton",
-   "a": "Newcastle"
-  },
-  {
-   "d": "2026-11-29",
-   "t": "15:05",
-   "L": "Premier League",
-   "h": "Crystal Palace",
-   "a": "Hull"
+   "h": "Sunderland",
+   "a": "Tottenham"
   },
   {
    "d": "2026-11-29",
@@ -1120,8 +1215,8 @@
    "d": "2026-12-02",
    "t": "20:30",
    "L": "Premier League",
-   "h": "Liverpool",
-   "a": "Sunderland"
+   "h": "Hull",
+   "a": "Nott'm Forest"
   },
   {
    "d": "2026-12-02",
@@ -1141,22 +1236,8 @@
    "d": "2026-12-02",
    "t": "20:30",
    "L": "Premier League",
-   "h": "Hull",
-   "a": "Nott'm Forest"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "21:15",
-   "L": "Premier League",
-   "h": "Bournemouth",
-   "a": "Brighton"
-  },
-  {
-   "d": "2026-12-02",
-   "t": "21:15",
-   "L": "Premier League",
-   "h": "Brentford",
-   "a": "Arsenal"
+   "h": "Liverpool",
+   "a": "Sunderland"
   },
   {
    "d": "2026-12-02",
@@ -1171,6 +1252,20 @@
    "L": "Premier League",
    "h": "Aston Villa",
    "a": "Everton"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "21:15",
+   "L": "Premier League",
+   "h": "Bournemouth",
+   "a": "Brighton"
+  },
+  {
+   "d": "2026-12-02",
+   "t": "21:15",
+   "L": "Premier League",
+   "h": "Brentford",
+   "a": "Arsenal"
   },
   {
    "d": "2026-12-02",
