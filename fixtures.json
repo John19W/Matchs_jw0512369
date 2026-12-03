@@ -1,5 +1,5 @@
 {
- "updated": "03/12/2026 05:28",
+ "updated": "03/12/2026 16:22",
  "items": [
   {
    "d": "2026-11-20",
@@ -113,6 +113,18 @@
    "d": "2026-11-21",
    "t": "15:30",
    "L": "Bundesliga",
+   "h": "Union Berlin",
+   "a": "RB Leipzig",
+   "s": [
+    1,
+    5
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-21",
+   "t": "15:30",
+   "L": "Bundesliga",
    "h": "Elversberg",
    "a": "Freiburg",
    "s": [
@@ -135,13 +147,13 @@
   },
   {
    "d": "2026-11-21",
-   "t": "15:30",
-   "L": "Bundesliga",
-   "h": "Union Berlin",
-   "a": "RB Leipzig",
+   "t": "16:00",
+   "L": "Premier League",
+   "h": "Tottenham",
+   "a": "Ipswich",
    "s": [
-    1,
-    5
+    2,
+    0
    ],
    "f": 1
   },
@@ -178,18 +190,6 @@
    "s": [
     1,
     4
-   ],
-   "f": 1
-  },
-  {
-   "d": "2026-11-21",
-   "t": "16:00",
-   "L": "Premier League",
-   "h": "Tottenham",
-   "a": "Ipswich",
-   "s": [
-    2,
-    0
    ],
    "f": 1
   },
@@ -376,6 +376,18 @@
   {
    "d": "2026-11-22",
    "t": "15:00",
+   "L": "Ligue 1",
+   "h": "Paris FC",
+   "a": "Angers SCO",
+   "s": [
+    4,
+    0
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-22",
+   "t": "15:00",
    "L": "Serie A",
    "h": "Bologna",
    "a": "Udinese",
@@ -406,18 +418,6 @@
    "s": [
     0,
     2
-   ],
-   "f": 1
-  },
-  {
-   "d": "2026-11-22",
-   "t": "15:00",
-   "L": "Ligue 1",
-   "h": "Paris FC",
-   "a": "Angers SCO",
-   "s": [
-    4,
-    0
    ],
    "f": 1
   },
@@ -508,24 +508,24 @@
   {
    "d": "2026-11-22",
    "t": "20:45",
-   "L": "Ligue 1",
-   "h": "Marseille",
-   "a": "Le Mans",
-   "s": [
-    2,
-    3
-   ],
-   "f": 1
-  },
-  {
-   "d": "2026-11-22",
-   "t": "20:45",
    "L": "Serie A",
    "h": "Atalanta",
    "a": "Inter",
    "s": [
     4,
     4
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-22",
+   "t": "20:45",
+   "L": "Ligue 1",
+   "h": "Marseille",
+   "a": "Le Mans",
+   "s": [
+    2,
+    3
    ],
    "f": 1
   },
@@ -698,6 +698,19 @@
    "d": "2026-11-25",
    "t": "21:00",
    "L": "Premier League",
+   "h": "Club Brugge",
+   "a": "Liverpool",
+   "C": "Ligue des champions",
+   "s": [
+    0,
+    3
+   ],
+   "f": 1
+  },
+  {
+   "d": "2026-11-25",
+   "t": "21:00",
+   "L": "Premier League",
    "h": "Sporting CP",
    "a": "Man United",
    "C": "Ligue des champions",
@@ -723,13 +736,13 @@
   {
    "d": "2026-11-25",
    "t": "21:00",
-   "L": "Premier League",
-   "h": "Club Brugge",
-   "a": "Liverpool",
+   "L": "Ligue 1",
+   "h": "Lille",
+   "a": "Bayern Munich",
    "C": "Ligue des champions",
    "s": [
-    0,
-    3
+    2,
+    1
    ],
    "f": 1
   },
@@ -760,19 +773,6 @@
    "f": 1
   },
   {
-   "d": "2026-11-25",
-   "t": "21:00",
-   "L": "Ligue 1",
-   "h": "Lille",
-   "a": "Bayern Munich",
-   "C": "Ligue des champions",
-   "s": [
-    2,
-    1
-   ],
-   "f": 1
-  },
-  {
    "d": "2026-11-27",
    "t": "20:30",
    "L": "Bundesliga",
@@ -787,11 +787,11 @@
   {
    "d": "2026-11-27",
    "t": "20:45",
-   "L": "Serie A",
-   "h": "Venezia",
-   "a": "Bologna",
+   "L": "Ligue 1",
+   "h": "Brest",
+   "a": "Paris FC",
    "s": [
-    0,
+    1,
     0
    ],
    "f": 1
@@ -799,11 +799,11 @@
   {
    "d": "2026-11-27",
    "t": "20:45",
-   "L": "Ligue 1",
-   "h": "Brest",
-   "a": "Paris FC",
+   "L": "Serie A",
+   "h": "Venezia",
+   "a": "Bologna",
    "s": [
-    1,
+    0,
     0
    ],
    "f": 1
@@ -1601,17 +1601,9 @@
   {
    "d": "2026-12-09",
    "t": "21:00",
-   "L": "Bundesliga",
-   "h": "Dortmund",
-   "a": "Inter",
-   "C": "Ligue des champions"
-  },
-  {
-   "d": "2026-12-09",
-   "t": "21:00",
    "L": "Premier League",
-   "h": "Liverpool",
-   "a": "Porto",
+   "h": "Arsenal",
+   "a": "Real Madrid",
    "C": "Ligue des champions"
   },
   {
@@ -1641,9 +1633,17 @@
   {
    "d": "2026-12-09",
    "t": "21:00",
+   "L": "Bundesliga",
+   "h": "Dortmund",
+   "a": "Inter",
+   "C": "Ligue des champions"
+  },
+  {
+   "d": "2026-12-09",
+   "t": "21:00",
    "L": "Premier League",
-   "h": "Arsenal",
-   "a": "Real Madrid",
+   "h": "Liverpool",
+   "a": "Porto",
    "C": "Ligue des champions"
   }
  ]
