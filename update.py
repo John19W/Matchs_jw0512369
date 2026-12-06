@@ -253,6 +253,38 @@ def historique_stats():
         print(len(rows), "matchs avec statistiques dans", fichier)
 
 
+def cotes_a_venir(fichier="data/odds.json"):
+    """Cotes 'plus/moins de 2,5 buts' des prochains matchs (football-data.co.uk/fixtures.csv)
+    -> probabilité du 'plus de 2,5 buts' (en %) sans la marge du bookmaker."""
+    import csv, io
+    texte = get("https://www.football-data.co.uk/fixtures.csv").decode("utf-8-sig", "replace")
+    rows = []
+    for r in csv.DictReader(io.StringIO(texte)):
+        h, a, dt = (r.get("HomeTeam") or "").strip(), (r.get("AwayTeam") or "").strip(), (r.get("Date") or "").strip()
+        m = re.match(r"^(\d{1,2})/(\d{1,2})/(\d{2,4})$", dt)
+        if not (h and a and m):
+            continue
+        plus = moins = None
+        for p, q in (("Avg>2.5", "Avg<2.5"), ("B365>2.5", "B365<2.5"), ("Max>2.5", "Max<2.5")):
+            try:
+                plus, moins = float(r.get(p) or ""), float(r.get(q) or "")
+                break
+            except ValueError:
+                continue
+        if not plus or not moins or plus <= 1 or moins <= 1:
+            continue
+        an = int(m.group(3))
+        an += 2000 if an < 100 else 0
+        proba = round(100 * (1 / plus) / (1 / plus + 1 / moins), 1)
+        rows.append([h, a, "%04d-%02d-%02d" % (an, int(m.group(2)), int(m.group(1))), proba])
+    if rows:
+        json.dump({"updated": datetime.now(TZ).strftime("%d/%m/%Y %H:%M"), "rows": rows},
+                  open(fichier, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        print(len(rows), "matchs avec cotes dans", fichier)
+    else:
+        print("Aucune cote trouvée : data/odds.json inchangé")
+
+
 if __name__ == "__main__":
     token = os.environ.get("FOOTBALL_DATA_TOKEN")
     if not token:
@@ -267,3 +299,7 @@ if __name__ == "__main__":
         historique_stats()
     except Exception as e:  # cette étape est facultative : elle ne doit jamais bloquer la mise à jour
         print("Statistiques passées non mises à jour :", e)
+    try:
+        cotes_a_venir()
+    except Exception as e:  # facultatif aussi : sans cotes, l'outil marche comme avant
+        print("Cotes non mises à jour :", e)
